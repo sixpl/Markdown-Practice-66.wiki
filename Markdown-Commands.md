@@ -9,7 +9,7 @@ Here are the list of things you have to practice using markdown.
 1. Table
 1. Upload Image
 1. Create a link to a webpage and and email address
-1. Embed a link to YouTube Video
+1. Link to a YouTube Video and embed a YouTube video
 1. Create a Table of Content
 
 ### Create a Table
@@ -29,4 +29,12 @@ I am going to upload a random image.
 To know more about the course, please visit: [ECT Content Writing Course](https://ect.co.in/content-writing-courses/)
 
 [Click here to send an email to us](mailto:ask@ect.co.in)
+
+### Link to a YouTube Video and embed a YouTube video
+
+[What is Content Writing?](https://www.youtube.com/watch?v=qlWfkeh67o4&t=45s)
+
+Embedding a YouTube Video:
+<div align=left><a href=”https://www.youtube.com/watch?v=Vpa9h1YvsQ8&t=24s”></a><div>
+
 
