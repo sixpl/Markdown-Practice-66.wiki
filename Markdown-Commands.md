@@ -9,5 +9,12 @@ Here are the list of things you have to practice using markdown.
 1. Table
 1. Upload Image
 1. Create a link to email address
-1. Create a Table of Content
 1. Embed a link to YouTube Video
+1. Create a Table of Content
+
+### Create a Table
+|S.No|Student's First Name|Session Attended|
+---| --- | ---
+|1| Reetika | Yes
+|2| Simran | No
+|3| Khushi | NA
