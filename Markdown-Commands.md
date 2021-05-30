@@ -22,4 +22,5 @@ Here are the list of things you have to practice using markdown.
 ### Upload an Image
 
 I am going to upload a random image.
+![Are you ready?](https://github.com/sixpl/Markdown-Practice-66/blob/main/Are-you-ready-ThinkstockPhotos-476520116.png)
 
