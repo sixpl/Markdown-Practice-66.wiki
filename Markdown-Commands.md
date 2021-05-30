@@ -18,3 +18,8 @@ Here are the list of things you have to practice using markdown.
 |1| Reetika | Yes
 |2| Simran | No
 |3| Khushi | NA
+
+### Upload an Image
+
+I am going to upload a random image.
+
